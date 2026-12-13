@@ -78,9 +78,3 @@ An offline desktop film-logging application hosting a modern web interface insid
 * **Key Highlights:** Local-first privacy architecture hosting an HTML/CSS/JS UI inside a `C#/.NET 8` WPF `WebView2` container.
 * **Security Architecture:** Protected with **AES-256-GCM** encryption and **PBKDF2 (600,000 iterations)**, auto-lock, brute-force lockout, and blocked external requests, DNS lookups, and WebRTC.
 * **Tech Stack:** C#, .NET 8, WPF, WebView2, JavaScript.
-
----
-
-#### 🌱 Carbon-Aware Software Scheduling *(Green Software Research)*
-Ongoing research building `LightGBM` forecasting models on **UK National Grid ESO Carbon Intensity API** data to predict grid carbon intensity and schedule flexible workloads into lower-carbon windows.
-* **Tech Stack:** Python, LightGBM, Time-Series Forecasting, Green Software Engineering.
