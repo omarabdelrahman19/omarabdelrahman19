@@ -13,7 +13,7 @@
 - 🎓 Software Engineering Undergraduate @ **Egyptian Chinese University in Cairo (ECU) (2024–2029)**
 - 💼 Ex-Software Development Intern @ **ECG Engineering Consultants Group** (`C#`, `WPF`, `Entity Framework`, `T-SQL`)
 - 🔭 Focused on building **end-to-end systems** across **Data Analytics**, **Computer Vision**, and **Security-Hardened Offline Applications**
-- 🌱 Currently researching **Carbon-Aware Software Scheduling** (`LightGBM` forecasting on UK National Grid ESO Carbon Intensity API) and pursuing a **CCNA-track Network Diploma**
+- 🌱 Currently pursuing a **CCNA-track Network Diploma**
 - 📜 Certified **Green Software Practitioner** (Green Software Foundation) • **Data Analysis Using AI** (Orange Digital Center × Instant) • **IELTS Band 7.0**
 - 📫 Connect with me on **[LinkedIn](https://www.linkedin.com/in/omar-abdelrahman-618872238)**
 
